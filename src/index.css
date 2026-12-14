@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&family=Cairo:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: 226 240 253;
+  --color-primary: 59 158 234;
+  --color-secondary: 247 148 58;
+}
+
+html, body {
+  font-family: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(255,221,148,0.35) 0%, rgba(255,221,148,0) 45%),
+    linear-gradient(180deg, #bfe4fb 0%, #e2f0fd 35%, #f3f8e9 100%);
+  background-attachment: fixed;
+}
+
+[dir='rtl'], .font-ar {
+  font-family: 'Cairo', 'Baloo 2', sans-serif;
+}
+
+/* hide scrollbars but keep scroll */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes pop-in {
+  0% { transform: scale(0.6); opacity: 0; }
+  70% { transform: scale(1.08); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes float-up {
+  0% { transform: translateY(14px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes wiggle {
+  0%,100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+@keyframes bob {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.7); }
+  100% { box-shadow: 0 0 0 16px rgba(255,255,255,0); }
+}
+@keyframes sparkle {
+  0%,100% { transform: scale(1) rotate(0); opacity: 1; }
+  50% { transform: scale(1.4) rotate(20deg); opacity: 0.7; }
+}
+@keyframes confetti-fall {
+  0% { transform: translateY(-20px) rotate(0); opacity: 1; }
+  100% { transform: translateY(120px) rotate(360deg); opacity: 0; }
+}
+
+.anim-pop { animation: pop-in 0.45s cubic-bezier(.34,1.56,.64,1) both; }
+.anim-float { animation: float-up 0.5s ease both; }
+.anim-bob { animation: bob 2.4s ease-in-out infinite; }
+.anim-wiggle { animation: wiggle 1.6s ease-in-out infinite; }
+.anim-sparkle { animation: sparkle 1.6s ease-in-out infinite; }
+
+.card-shadow { box-shadow: 0 10px 24px -8px rgba(40,80,140,0.35); }
+.soft-shadow { box-shadow: 0 6px 18px -6px rgba(40,80,140,0.25); }
+
+* { -webkit-tap-highlight-color: transparent; }
+button { touch-action: manipulation; }
