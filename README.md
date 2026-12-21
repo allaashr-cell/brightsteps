@@ -82,3 +82,4 @@ git clone https://github.com/allaashr-cell/brightsteps.git
 cd brightsteps
 npm install
 npm run dev
+![الصفحة الرئيسية لتطبيق BrightSteps](./Home%20page.png)
