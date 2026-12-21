@@ -33,3 +33,52 @@ tool to rebuild the app on another service.
 
 Your records and stored files are not in this download. To get everything, open the
 App tab, then Developer, and choose Download everything.
+
+# BrightSteps
+
+تطبيق تعليمي عربي تفاعلي للأطفال، يجمع بين التعلم واللعب من خلال دروس قصيرة، اختبارات، ألعاب تعليمية، وأنشطة يومية تساعد على تطوير مهارات الطفل بطريقة ممتعة وسهلة.
+
+## تشغيل التطبيق
+
+[فتح تطبيق BrightSteps مباشرة](https://allaashr-cell.github.io/brightsteps/)
+
+## مميزات المشروع
+
+- واجهة عربية سهلة الاستخدام.
+- دروس وأنشطة تعليمية مناسبة للأطفال.
+- اختبارات تفاعلية مع نتائج فورية.
+- ألعاب تعليمية لتنمية مهارات الحساب والذاكرة والحروف والأشكال.
+- تحديات وأنشطة يومية.
+- متابعة تقدم المتعلم والنقاط والنجوم.
+- تصميم متجاوب يعمل على الهاتف والكمبيوتر.
+- النشر التلقائي عبر GitHub Pages.
+- تحديث التطبيق تلقائيًا عند دفع تعديلات جديدة إلى فرع `main`.
+
+## الأقسام التعليمية
+
+- الدروس.
+- الاختبارات.
+- الألعاب التعليمية.
+- التحدي اليومي.
+- متابعة التقدم والإنجازات.
+
+## التقنيات المستخدمة
+
+- React 18
+- Vite 5
+- JavaScript
+- JSX
+- React Router
+- Tailwind CSS
+- GitHub Actions
+- GitHub Pages
+
+## تشغيل المشروع محليًا
+
+لتشغيل المشروع على جهازك:
+
+```bash
+git clone https://github.com/allaashr-cell/brightsteps.git
+cd brightsteps
+npm install
+npm run dev
