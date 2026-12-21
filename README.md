@@ -1,5 +1,7 @@
 ## GitHub Pages
+# BrightSteps
 
+[فتح التطبيق مباشرة](https://allaashr-cell.github.io/brightsteps/)
 This project includes a GitHub Actions workflow at `.github/workflows/deploy-pages.yml`. Pushes to `main` build the Vite app and deploy it to GitHub Pages. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
 
 # BrightSteps
